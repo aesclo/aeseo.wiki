@@ -1,0 +1,29 @@
+# folder structure for Aeseo
+
+📁client
+
+📁server
+    📁app
+        📁controllers
+        📁models
+        📁routes
+        📁services
+        📁utils
+    📁config
+    📁tests
+📁shared
+    📁constants
+    📁helpers
+    📁models
+    📁services
+⚙.env
+
+.gitignore
+
+README.md
+
+Requirement.txt
+
+
+
+
